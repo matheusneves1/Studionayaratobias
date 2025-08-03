@@ -1,0 +1,17 @@
+# 1. Acesse a pasta do projeto
+cd caminho/para/sua/pasta
+
+# 2. Inicialize o Git
+git init
+
+# 3. Adicione os arquivos
+git add .
+
+# 4. Faça o commit
+git commit -m "Primeiro commit do projeto Studio Nayara Tobias"
+
+# 5. Conecte com o GitHub (altere a URL para o seu repositório)
+git remote add origin https://github.com/seu-usuario/studio-agenda.git
+
+# 6. Envie os arquivos
+git push -u origin main
